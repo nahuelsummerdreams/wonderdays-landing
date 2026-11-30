@@ -3,12 +3,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="robots" content="noindex, nofollow">
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1822744489058747');fbq('track','PageView');document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-buy],[data-game]');if(a)fbq('track','InitiateCheckout')},true);</script>
 <title>WonderDays · The Christmas Mega Pack</title>
 <meta name="description" content="25 days of screen-free Christmas adventures for the whole family. Print it, open a door a day and play together.">
 <meta name="theme-color" content="#0B3326">
 <meta property="og:type" content="website">
 <meta property="og:title" content="WonderDays · The Christmas Mega Pack">
-<meta property="og:description" content="25 screen-free days of Christmas: a 25-door advent calendar, adventure cards, passport, badges and more. Print it at home. $20.">
+<meta property="og:description" content="25 screen-free days of Christmas: a 25-door advent calendar, adventure cards, passport, badges and more. Print it at home. $10.">
 <meta property="og:image" content="assets/en/hero-megapack.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23C8323C'/%3E%3Ctext x='32' y='44' font-size='34' font-weight='700' text-anchor='middle' fill='%23ffffff' font-family='Georgia'%3E25%3C/text%3E%3C/svg%3E">
@@ -648,38 +649,118 @@ body.sb .musicbtn{bottom:calc(86px + env(safe-area-inset-bottom,0px))}
 #intro .ihint{position:absolute;left:0;right:0;bottom:calc(7vh + env(safe-area-inset-bottom,0px));text-align:center;z-index:4}
 #intro .ihint .hint{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:.5rem 1.1rem;font:700 .95rem var(--f-body);color:#fff}
 @media(prefers-reduced-motion:reduce){#intro{display:none}}
+.gbadge{display:inline-flex;align-items:center;gap:.45rem;margin:.7rem auto 0;padding:.45rem .9rem;border-radius:99px;background:rgba(255,255,255,.14);border:1px solid rgba(246,196,83,.55);color:inherit;font-weight:800;font-size:.9rem}.gbadge b{color:var(--gold)}
+.was{text-decoration:line-through;opacity:.6;font-weight:700}.bfbadge{display:inline-block;margin:.5rem 0;padding:.4rem .9rem;border-radius:99px;background:#c8323c;color:#fff;font-weight:800;letter-spacing:.04em;font-size:.95rem}.bfprice{margin:.8rem 0 .2rem;font:400 2.4rem var(--f-display)}.bfprice .was{font-size:1.5rem;margin-right:.5rem}.bfsave{font-weight:800;color:var(--gold)}
+.bfstrip{position:relative;overflow:hidden;margin:0 auto 1rem;max-width:560px;padding:1.1rem 1rem;border-radius:14px;text-align:center;background:radial-gradient(60% 120% at 12% 50%,rgba(178,34,52,.75),transparent 70%),radial-gradient(60% 120% at 88% 50%,rgba(40,70,160,.8),transparent 70%),#0a0f1c;box-shadow:0 10px 24px rgba(0,0,0,.35);border:2px solid rgba(255,255,255,.18)}.bfstrip b{display:block;color:#fff;font:900 clamp(2.4rem,9vw,3.6rem)/.95 Figtree,Arial,sans-serif;letter-spacing:.02em;text-transform:uppercase}.bfstrip span{display:block;margin-top:.5rem;color:#ffe08a;font:800 .95rem Figtree,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+
+/* ===== hero visual (Black Friday) ===== */
+.hero .eyebrow{font-size:1.02rem;letter-spacing:.04em;background:linear-gradient(90deg,#d2373f,#ff6a3d);color:#fff;padding:8px 18px;border-radius:999px;display:inline-block;box-shadow:0 6px 22px rgba(210,55,63,.45)}
+.hero h1{font-size:clamp(1.85rem,4.8vw,3.4rem);line-height:1.12}
+.hv-q{font-size:clamp(1.35rem,3.6vw,2.2rem);font-weight:800;color:var(--gold);margin:2rem auto .6rem;max-width:820px;line-height:1.2;text-shadow:0 3px 20px rgba(0,0,0,.4)}
+.hv-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:1000px;margin:2rem auto 0}
+.hv-card{background:rgba(255,255,255,.09);border:1px solid rgba(255,225,140,.4);border-radius:18px;padding:18px 12px;text-align:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.hv-card i{display:block;font-style:normal;font-size:2.1rem;line-height:1}
+.hv-card b{display:block;color:#fff;font-size:1.02rem;line-height:1.25;margin-top:8px}
+.hv-card span{display:block;color:#cfe6d9;font-size:.9rem;line-height:1.3;margin-top:4px}
+.hv-bonus{background:linear-gradient(160deg,rgba(210,55,63,.55),rgba(255,106,61,.35));border-color:var(--gold)}
+@media(max-width:820px){.hv-cards{grid-template-columns:repeat(2,1fr)}}
+.hv-dl{max-width:720px;margin:1.6rem auto 0;font-size:1.15rem;color:#fff}
+.hv-dl b{color:var(--gold)}
+.hv-offer{border:2px solid var(--gold);background:linear-gradient(160deg,rgba(15,74,55,.95),rgba(10,50,38,.95));box-shadow:0 18px 50px rgba(0,0,0,.45),0 0 0 6px rgba(255,225,140,.12)}
+.hv-price{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;margin:.4rem 0 1rem}
+.hv-price .was{font-size:1.6rem;opacity:.75}
+.hv-now{font-size:clamp(3.4rem,11vw,5rem);font-weight:900;line-height:1;color:var(--gold);text-shadow:0 4px 24px rgba(255,200,60,.35)}
+.hv-pill{background:#d2373f;color:#fff;font-weight:800;border-radius:999px;padding:6px 14px;font-size:.95rem;letter-spacing:.03em;transform:rotate(-4deg)}
+.hv-cta{animation:hvpulse 2.2s ease-in-out infinite}
+@keyframes hvpulse{0%,100%{transform:scale(1);box-shadow:0 8px 24px rgba(210,55,63,.5)}50%{transform:scale(1.035);box-shadow:0 12px 34px rgba(255,106,61,.7)}}
+@media(prefers-reduced-motion:reduce){.hv-cta{animation:none}}
+
+/* ===== photos: moments ===== */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:1.6rem auto 0;max-width:900px}
+.duo figure,.whophoto,.closephoto{margin:0;position:relative;border-radius:22px;overflow:hidden;background:#0b2a1f;box-shadow:0 14px 34px rgba(11,42,31,.28)}
+.duo img,.whophoto img,.closephoto img{display:block;width:100%;height:100%;object-fit:cover;cursor:zoom-in}
+.duo img{aspect-ratio:4/5}
+.duo figcaption,.whophoto figcaption{position:absolute;left:0;right:0;bottom:0;padding:11px 14px;background:rgba(11,42,31,.86);color:#fff;font:700 .92rem/1.25 var(--f-body);text-align:center}
+.photonote{font-size:.74rem;color:var(--muted);text-align:center;margin:.55rem 0 1.4rem}
+.who{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:28px;align-items:center;max-width:960px;margin:1.6rem auto 1rem;text-align:left}
+.whophoto img{aspect-ratio:2/3}
+.whotxt .lead{text-align:left}
+.closephoto{max-width:520px;margin:0 auto 1.8rem}
+.closephoto img{aspect-ratio:2/3}
+@media(max-width:760px){.who{grid-template-columns:1fr;gap:18px}.whophoto{max-width:420px;margin:0 auto}.duo{gap:8px}.duo figcaption{font-size:.78rem;padding:9px 8px}}
+
+.flatlay{margin:1.6rem auto 2rem;max-width:640px;position:relative;border-radius:22px;overflow:hidden;box-shadow:0 14px 34px rgba(0,0,0,.35);background:#0b2a1f}
+.flatlay img{display:block;width:100%;height:auto;cursor:zoom-in}
+.flatlay figcaption{padding:10px 14px;background:rgba(11,42,31,.9);color:#cfe6d9;font:600 .78rem/1.35 var(--f-body);text-align:center}
+
+/* ===== hero: las portadas reales sobre la mesa de la foto ===== */
+.stage::before{content:'';position:absolute;inset:-14px;z-index:0;background:url(assets/photo-hero-table.webp) center 40%/cover no-repeat;filter:blur(3.5px) brightness(.62) saturate(1.1)}
+.stage::after{content:'';position:absolute;inset:0;z-index:0;background:radial-gradient(70% 60% at 50% 45%,rgba(11,51,38,.0),rgba(11,40,30,.45) 100%);pointer-events:none}
+
+/* ===== garantias y confianza ===== */
+.trustrow{list-style:none;margin:1rem auto 0;padding:0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:720px}
+.trustrow li{display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,.12);border:1px solid rgba(246,196,83,.5);color:#fff;border-radius:999px;padding:7px 13px;font:700 .82rem/1.2 var(--f-body)}
+.trustrow li[hidden]{display:none}
+.trustrow li i{font-style:normal;font-size:1rem}
+.trustrow.dark li{background:#fff;border:2px solid var(--mist);color:var(--night)}
+.garbox{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;max-width:860px;margin:1.6rem auto 0;background:#fff;border:3px solid var(--gold);border-radius:26px;padding:26px 28px;box-shadow:0 14px 34px rgba(11,42,31,.16);text-align:left}
+.garbox .seal{width:150px;height:150px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#2a8a66,#0f4a37);border:6px solid var(--gold);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 8px 22px rgba(0,0,0,.28);flex:none}
+.garbox .seal b{font:400 3.4rem/1 var(--f-display)}
+.garbox .seal span{font:800 .9rem/1 var(--f-body);letter-spacing:.18em;margin-top:2px}
+.garbox .seal small{font:800 .58rem/1.25 var(--f-body);letter-spacing:.08em;margin-top:6px;color:var(--gold)}
+.garcopy h3{font:400 1.55rem/1.15 var(--f-display);color:var(--night);margin:0 0 .5rem}
+.garcopy .lead{text-align:left;margin:0 0 .9rem;font-size:1rem}
+.garsteps{list-style:none;margin:0;padding:0;counter-reset:gs}
+.garsteps li{counter-increment:gs;position:relative;padding:8px 0 8px 40px}
+.garsteps li::before{content:counter(gs);position:absolute;left:0;top:8px;width:28px;height:28px;border-radius:50%;background:var(--berry);color:#fff;font:400 .95rem var(--f-display);display:grid;place-items:center}
+.garsteps b{display:block;color:var(--night);font-size:.97rem}
+.garsteps span{display:block;color:var(--muted);font-size:.88rem;line-height:1.4}
+.trustgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:960px;margin:1.6rem auto 0}
+.tg{background:#fff;border:2px solid var(--mist);border-radius:18px;padding:16px 16px 18px;text-align:center}
+.tg[hidden]{display:none}
+.tg i{font-style:normal;font-size:1.7rem;display:block;margin-bottom:4px}
+.tg b{display:block;color:var(--night);font-size:1rem;margin-bottom:4px}
+.tg span{display:block;color:var(--muted);font-size:.85rem;line-height:1.4}
+.tg a{color:var(--pine);font-weight:800;overflow-wrap:anywhere}
+.gnote2{margin:1.2rem auto 0;color:var(--muted);font-size:.85rem;max-width:620px}
+@media(max-width:760px){.garbox{grid-template-columns:1fr;text-align:center;padding:22px 18px;gap:16px}.garbox .seal{margin:0 auto}.garcopy .lead,.garcopy h3{text-align:center}.garsteps{text-align:left}.trustgrid{grid-template-columns:1fr 1fr;gap:10px}.tg{padding:13px 10px}.tg span{font-size:.8rem}}
+@media(max-width:420px){.trustgrid{grid-template-columns:1fr}}
 </style>
+<link rel="stylesheet" href="assistant/assistant.css">
 </head><body>
 
 <script>try{if(sessionStorage.getItem('wd_intro')==='1')document.documentElement.classList.add('seen')}catch(e){}</script>
 <div id="intro" class="snowy" aria-hidden="true"><div class="isky"></div><div class="ibrand"><img src="assets/logo-cream.webp" width="600" height="248" alt=""></div><div class="fly"><img src="assets/santa-trineo.webp" width="960" height="374" alt=""></div><div class="isay"><img src="assets/chat-santa.webp" width="256" height="256" alt=""><span><b>Ho, ho, ho!</b>Welcome to WonderDays!</span></div><div class="ihint"><span class="hint">♪ Tap to enter with Christmas music</span></div></div>
 <a class="skip" href="#adentro">Skip to content</a>
 <div class="progress" aria-hidden="true"></div>
-<header class="topbar"><div class="wrap"><img src="assets/logo-cream.webp" width="600" height="248" alt="WonderDays"><nav><a href="#adentro">What’s included</a><a href="#como">How it works</a><a href="#faq">FAQ</a><a class="btn btn-red btn-sm" href="#checkout" data-buy>Buy now</a></nav></div></header>
+<header class="topbar"><div class="wrap"><img src="assets/logo-cream.webp" width="600" height="248" alt="WonderDays"><nav><a href="#adentro">What’s included</a><a href="#como">How it works</a><a href="#faq">FAQ</a><a class="btn btn-red btn-sm" href="#checkout" data-buy>Buy now · $10</a></nav></div></header>
 <main id="top">
 
 <!-- 01 HERO -->
 <section class="hero"><div class="sky"></div><div class="aurora"></div><canvas id="snowc" aria-hidden="true"></canvas><div class="garland" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="orn o1"></span><span class="orn o2"></span><span class="orn o3"></span><span class="orn o4"></span><div class="wrap">
-<span class="eyebrow">A Christmas experience for the whole family</span>
-<h1>This Christmas, give them something no toy can replace: time together.</h1>
+<div class="bfstrip" role="img" aria-label="Black Friday special"><b>Black<br>Friday</b><span>Special offer · 25% off</span></div><span class="eyebrow">🔥 Black Friday special · 25% off</span>
+<h1>25 Days of Christmas Magic, Games &amp; Adventures to Help Your Kids Unplug from Screens and Rediscover the Joy of Being Together.</h1>
 <div class="mock"><div class="stage" role="img" aria-label="The WonderDays Mega Pack: parents’ guide, 25-door advent calendar, coloring book, passport, mission cards, envelope and badges"><img class="s s-cb" src="assets/en/cb-cover-s.webp" width="360" height="466" alt="" decoding="async"><img class="s s-gd" src="assets/guide-cover-real-s.webp" width="360" height="508" alt="" decoding="async" fetchpriority="high"><img class="s s-cal" src="assets/en/adv-cover-s.webp" width="360" height="465" alt="" decoding="async"><img class="s s-board" src="assets/en/adv-board-s.webp" width="760" height="692" alt="" decoding="async" fetchpriority="high"><img class="s s-pas" src="assets/en/pas-cover-s.webp" width="360" height="466" alt="" decoding="async"><img class="s s-env" src="assets/en/env-2-s.webp" width="280" height="363" alt="" decoding="async"><img class="s s-c1" src="assets/en/card-05-f-s.webp" width="280" height="420" alt="" decoding="async"><img class="s s-c2" src="assets/en/card-01-f-s.webp" width="280" height="420" alt="" decoding="async"><img class="s s-c3" src="assets/en/card-12-f-s.webp" width="280" height="420" alt="" decoding="async"><img class="s s-c4" src="assets/en/card-18-f-s.webp" width="280" height="420" alt="" decoding="async"><img class="s s-c5" src="assets/en/card-25-f-s.webp" width="280" height="420" alt="" decoding="async"><img class="s b b1" src="assets/badge-01-s.webp" width="120" height="120" alt="" decoding="async"><img class="s b b2" src="assets/badge-06-s.webp" width="120" height="120" alt="" decoding="async"><img class="s b b3" src="assets/badge-10-s.webp" width="120" height="120" alt="" decoding="async"><img class="s b b4" src="assets/badge-14-s.webp" width="120" height="120" alt="" decoding="async"><img class="s b b5" src="assets/badge-20-s.webp" width="120" height="120" alt="" decoding="async"><img class="s b b6" src="assets/badge-23-s.webp" width="120" height="120" alt="" decoding="async"><img class="s b b7" src="assets/badge-17-s.webp" width="120" height="120" alt="" decoding="async"></div></div>
-<p class="lead lead-below"><b>25 days. 25 adventures. A Christmas full of memories they’ll never forget.</b></p>
-<p class="lead lead2" style="margin-top:1rem">Picture your kids waking up every day excited to discover a brand-new Christmas adventure.</p>
-<p class="lead lead2" style="margin-top:1rem">More laughter. More creativity. More family time. Fewer screens, and less time wondering what to do.</p>
-<p class="lead lead2" style="margin-top:1rem">With WonderDays you get 25 days of activities, games and challenges, all planned for you, to turn every day of December into a special moment.</p>
-<ul class="hl">
-<li><b>🎄 25 days of Christmas adventures</b></li>
-<li><b>🧒 Activities for kids ages 3 to 10</b></li>
-<li><b>📵 More fun moments, fewer screens</b></li>
-<li><b>🗓️ Ideas ready to go, so you don’t have to improvise every day</b></li>
-<li><b>❤️ A new tradition for the whole family</b></li>
-</ul>
-<div class="herocard">
-<a class="btn btn-red cta-big" href="#checkout" data-buy>Get my 25 days of magic</a>
-<p class="fine priceuntil" hidden style="margin:.5rem 0 0"></p>
-<p class="fine" style="margin-bottom:0">Digital product · Download after payment is confirmed · No subscription.</p>
+<p class="hv-q">Does it feel like every moment of boredom ends with a screen?</p>
+<p class="lead lead2" style="margin-top:.4rem"><b>WonderDays</b> is a printable Christmas activity kit designed to fill every day of December with excitement, creativity, and unforgettable family moments. It includes fun activities, challenges, music, games, and surprises to keep your kids entertained without relying on phones, tablets, or TV.</p>
+<p class="lead lead2" style="margin-top:1rem">This December, give your kids something much more meaningful: quality time, shared laughter, and experiences they’ll remember long after Christmas.</p>
+<p class="lead lead2" style="margin-top:1rem">With WonderDays, every day becomes a new adventure filled with imagination, creativity, play, and family fun. Because Christmas isn’t just about waiting for presents—<b>it’s about making memories together.</b></p>
+<div class="hv-cards">
+<div class="hv-card"><i aria-hidden="true">🎄</i><b>25 activity cards</b><span>filled with Christmas adventures and daily missions</span></div>
+<div class="hv-card"><i aria-hidden="true">🎨</i><b>Games &amp; creative activities</b><span>and challenges to spark their imagination</span></div>
+<div class="hv-card"><i aria-hidden="true">🎁</i><b>Advent calendar</b><span>and ready-to-print materials</span></div>
+<div class="hv-card hv-bonus"><i aria-hidden="true">❤️</i><b>3 BONUS game collections</b><span>to enjoy even more family fun!</span></div>
 </div>
-<p class="askline">Questions? <button type="button" data-chat>Chat with Santa</button></p>
+<p class="hv-dl">Download, print, and get ready for <b>25 days of Christmas magic, connection, and screen-free fun.</b></p>
+<div class="herocard hv-offer">
+<div class="bfbadge">🔥 BLACK FRIDAY · 25% OFF</div>
+<div class="hv-price"><s class="was">$20</s><span class="hv-now">$10</span><span class="hv-pill">SAVE 25%</span></div>
+<a class="btn btn-red cta-big hv-cta" href="#checkout" data-buy>I WANT MY WONDERDAYS · $10</a>
+<p class="fine priceuntil" hidden style="margin:.5rem 0 0"></p>
+<p class="fine" style="margin-bottom:0">Digital download · One-time payment · No subscription · 🛡️ 7-day money-back guarantee.</p>
+</div>
+<ul class="trustrow" aria-label="Why you can buy with confidence"><li data-needs="refund" hidden><i aria-hidden="true">&#128737;&#65039;</i><b>7-day money-back guarantee</b></li><li><i aria-hidden="true">&#9993;&#65039;</i><b>Digital delivery by email</b></li><li><i aria-hidden="true">&#128179;</i><b>One-time payment &middot; No subscription</b></li><li class="secure" hidden><i aria-hidden="true">&#128274;</i><b>Secure checkout</b></li></ul>
+<p class="askline">Questions? <button type="button" data-assistant>Ask the WonderDays Assistant</button></p>
 <div class="chips"><span class="chip">For kids ages 3 to 10</span><span class="chip" id="cd" hidden></span></div>
 </div>
 <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path fill="#D2373F" d="M0 40 C 120 85 240 85 360 50 C 480 15 600 15 720 50 C 840 85 960 85 1080 50 C 1200 15 1320 15 1440 45 L1440 90 L0 90 Z"/></svg>
@@ -696,7 +777,7 @@ body.sb .musicbtn{bottom:calc(86px + env(safe-area-inset-bottom,0px))}
 <section><div class="wrap center">
 <span class="eyebrow">What happens in a lot of families</span>
 <h2 class="rv">Does December fly by, and you’re not enjoying it as much as you’d like?</h2>
-<figure class="ph ban rv"><img src="assets/foto-dolor.webp" width="1000" height="679" alt="A family on the couch, each person on a screen, next to the Christmas tree" class="t" loading="lazy" decoding="async"><figcaption>Illustrative image</figcaption></figure>
+<div class="duo rv"><figure><img src="assets/photo-table-screens.webp" width="928" height="1152" alt="A family around the Christmas table, the kids and both parents each looking at a screen" loading="lazy" decoding="async" tabindex="0" role="button" data-lb="moments" data-src="assets/photo-table-screens.webp" data-cap="Together, but on separate screens"><figcaption>Together, but on separate screens</figcaption></figure><figure><img src="assets/photo-mom-tablets.webp" width="960" height="960" alt="A mom sitting between her two kids on the couch, both kids on tablets, in front of the Christmas tree" loading="lazy" decoding="async" tabindex="0" role="button" data-lb="moments" data-src="assets/photo-mom-tablets.webp" data-cap="When screens are the easy answer"><figcaption>When screens are the easy answer</figcaption></figure></div><p class="photonote">Illustrative images</p>
 <p class="soft">You want your kids to have a magical Christmas. You want to spend time with them, play, make memories and enjoy their childhood. But the reality is often different.</p>
 <p class="soft"><b>Does any of this sound familiar?</b></p>
 <div class="pkone">
@@ -708,20 +789,20 @@ body.sb .musicbtn{bottom:calc(86px + env(safe-area-inset-bottom,0px))}
 <li class="rv d1"><b>5. It feels like your kids are growing up too fast.</b><span>You know this stage won’t last forever. You want them to remember the little traditions, the surprises and the special moments of every Christmas.</span></li>
 </ul></div>
 <p class="big2 rv">You don’t need to plan a perfect Christmas. <em>You need more chances to enjoy it together.</em></p>
-<p class="cta-row"><a class="btn btn-red cta-big" href="#checkout" data-buy>I want more family moments</a></p>
+<p class="cta-row"><a class="btn btn-red cta-big" href="#checkout" data-buy>I want more family moments · $10</a></p>
 </div></section>
 
 <!-- 03 THE EMOTIONAL RE-HOOK -->
 <section class="ice"><div class="wrap">
 <div class="center"><span class="eyebrow">What really matters</span>
 <h2 class="rv">Your kids won’t stay little forever.</h2></div>
-<figure class="ph ban rv"><img src="assets/foto-beneficio.webp" width="1000" height="747" alt="A family with the grandparents laughing and playing together at the table, with the passport and cards from the Mega Pack" class="r" loading="lazy" decoding="async"><figcaption>Illustrative image</figcaption></figure>
+<div class="duo rv"><figure><img src="assets/photo-parents-notice.webp" width="928" height="1152" alt="A mom and dad on the couch looking gently at their two kids, who are on a tablet and a phone" loading="lazy" decoding="async" tabindex="0" role="button" data-lb="moments" data-src="assets/photo-parents-notice.webp" data-cap="The moment you notice"><figcaption>The moment you notice</figcaption></figure><figure><img src="assets/photo-family-coloring.webp" width="896" height="1080" alt="A family of four laughing around the coffee table, coloring and putting a puzzle together" loading="lazy" decoding="async" tabindex="0" role="button" data-lb="moments" data-src="assets/photo-family-coloring.webp" data-cap="The moment it changes"><figcaption>The moment it changes</figcaption></figure></div><p class="photonote">Illustrative images</p>
 <div class="pkone">
 <div><p class="soft" style="margin:0">One day they’ll grow up. And they may not remember every gift they got, but they’ll remember some of those afternoons decorating the house, the laughter while playing together, the little surprises and the traditions you shared.</p>
 <p class="quote">Christmas isn’t only about what’s under the tree. It’s about everything that happens around it.</p>
 <p class="soft" style="margin-left:0">You don’t have to plan something extraordinary every day. Sometimes a small adventure is enough to make a huge memory.</p></div>
 </div>
-<p class="cta-row center"><a class="btn btn-red cta-big" href="#checkout" data-buy>I want a special Christmas</a></p>
+<p class="cta-row center"><a class="btn btn-red cta-big" href="#checkout" data-buy>I want a special Christmas · $10</a></p>
 </div></section>
 
 <!-- 04 THE SOLUTION -->
@@ -741,8 +822,8 @@ body.sb .musicbtn{bottom:calc(86px + env(safe-area-inset-bottom,0px))}
 </ul>
 <div class="pricebar pbx rv">
 <img src="assets/en/megapack-caja.webp" width="366" height="520" alt="The WonderDays Christmas Megapack box" class="pbimg" loading="lazy" decoding="async">
-<div class="pbt"><span class="pb-k">WonderDays Mega Pack</span><div class="pb-a">$20</div><span class="pb-s">One-time payment · 25 days of adventures · 11 printable materials</span>
-<a class="btn btn-red cta-big" href="#checkout" data-buy>Get my 25 days of magic</a><span class="pb-n">Digital product · Download after payment is confirmed · No subscription.</span></div>
+<div class="pbt"><span class="pb-k">WonderDays Mega Pack</span><div class="pb-a"><s class="was">$20</s> $10</div><span class="pb-s">One-time payment · 25 days of adventures · 11 printable materials</span>
+<a class="btn btn-red cta-big" href="#checkout" data-buy>Get my 25 days of magic · $10</a><span class="pb-n">Digital product · Download after payment is confirmed · No subscription.</span></div>
 </div>
 <p class="cta-row" style="margin-top:1.2rem"><a class="btn btn-red cta-big" href="#adentro">Discover the 25 days</a></p>
 </div></section>
@@ -751,6 +832,7 @@ body.sb .musicbtn{bottom:calc(86px + env(safe-area-inset-bottom,0px))}
 <section class="ice"><div class="wrap center">
 <span class="eyebrow">Simple and organized</span>
 <h2 class="rv">Creating a special Christmas can be easier than you think.</h2>
+<div class="duo rv"><figure><img src="assets/photo-sofa-phones.webp" width="928" height="1242" alt="A family on the couch in front of the Christmas tree, each one looking at their own phone or tablet" loading="lazy" decoding="async" tabindex="0" role="button" data-lb="moments" data-src="assets/photo-sofa-phones.webp" data-cap="Christmas, each on their own screen"><figcaption>Christmas, each on their own screen</figcaption></figure><figure><img src="assets/photo-tree-together.webp" width="928" height="1392" alt="Grandparents, parents and kids laughing together around the Christmas tree with a golden retriever and a cat" loading="lazy" decoding="async" tabindex="0" role="button" data-lb="moments" data-src="assets/photo-tree-together.webp" data-cap="Christmas, all together"><figcaption>Christmas, all together</figcaption></figure></div><p class="photonote">Illustrative images</p>
 <div class="price" id="como" style="margin-top:1.6rem"><ol class="steps5">
 <li><b>Step 1 · Get your WonderDays.</b> You complete your purchase and receive the digital materials after payment is confirmed.</li>
 <li><b>Step 2 · Print and prepare.</b> You print the materials and follow the step-by-step assembly guide.</li>
@@ -758,7 +840,7 @@ body.sb .musicbtn{bottom:calc(86px + env(safe-area-inset-bottom,0px))}
 <li><b>Step 4 · Enjoy the 25 days.</b> Every day your kids discover a new activity, game or challenge to enjoy.</li>
 </ol></div>
 <div class="need" style="margin-top:1.4rem"><div><h3>Important</h3><p>Setting up the calendar the first time takes about 90 minutes. You’ll need a printer, paper, cardstock, scissors and glue. The little optional gifts for the compartments are chosen and supplied by each family.</p></div></div>
-<p class="cta-row" style="margin-top:1.6rem"><a class="btn btn-red cta-big" href="#checkout" data-buy>I want to set up my WonderDays</a></p>
+<p class="cta-row" style="margin-top:1.6rem"><a class="btn btn-red cta-big" href="#checkout" data-buy>I want to set up my WonderDays · $10</a></p>
 </div></section>
 
 <!-- 06 THE ACTIVITIES -->
@@ -788,7 +870,7 @@ body.sb .musicbtn{bottom:calc(86px + env(safe-area-inset-bottom,0px))}
 <button type="button" class="flip" aria-label="Flip the day 12 card"><span class="fi"><img src="assets/en/card-12-f.webp" width="640" height="960" alt="Day 12 card, front" class="ff" loading="lazy" decoding="async"><img src="assets/en/card-12-b.webp" width="640" height="960" alt="Day 12 card, back" class="fb" loading="lazy" decoding="async"></span></button>
 <button type="button" class="flip" aria-label="Flip the day 18 card"><span class="fi"><img src="assets/en/card-18-f.webp" width="640" height="960" alt="Day 18 card, front" class="ff" loading="lazy" decoding="async"><img src="assets/en/card-18-b.webp" width="640" height="960" alt="Day 18 card, back" class="fb" loading="lazy" decoding="async"></span></button>
 </div></div>
-<p class="cta-row center" style="margin-top:1.6rem"><a class="btn btn-red cta-big" href="#checkout" data-buy>I want to discover the 25 adventures</a></p>
+<p class="cta-row center" style="margin-top:1.6rem"><a class="btn btn-red cta-big" href="#checkout" data-buy>I want to discover the 25 adventures · $10</a></p>
 </div></section>
 
 <!-- 07 WHAT'S INCLUDED -->
@@ -796,6 +878,7 @@ body.sb .musicbtn{bottom:calc(86px + env(safe-area-inset-bottom,0px))}
 <span class="eyebrow">WonderDays Mega Pack</span>
 <h2 class="rv">Everything you need to create 25 days of Christmas adventures.</h2>
 <p class="lead">Eleven materials as digital files to print at home. Nothing physical is shipped.</p>
+<figure class="flatlay rv"><img src="assets/photo-materials-table.webp" width="896" height="1200" alt="A wooden table covered with Christmas printables: advent calendar, coloring book, passport, mission envelopes, cards, colored pencils and scissors" loading="lazy" decoding="async" tabindex="0" role="button" data-lb="moments" data-src="assets/photo-materials-table.webp" data-cap="Printable materials, ready to print and play"><figcaption>Illustrative image of the kind of printables in the pack. The real covers are shown below.</figcaption></figure>
 <ul class="rcv">
 <li class="rv"><img src="assets/en/adv-cover.webp" width="800" height="1035" alt="Advent Calendar cover" loading="lazy" decoding="async" data-lb="rc" data-cap="Advent Calendar" data-src="assets/en/adv-cover.webp" role="button" tabindex="0" aria-label="Ampliar: Advent Calendar cover"><b>Advent Calendar</b><span>Waiting for Christmas becomes an adventure: 25 doors, one per day</span></li>
 <li class="rv d1"><img src="assets/guide-cover-real.webp" width="760" height="1074" alt="Parents’ Guide cover" loading="lazy" decoding="async" data-lb="rc" data-cap="Parents’ Guide" data-src="assets/guide-cover-real.webp" role="button" tabindex="0" aria-label="Ampliar: Parents’ Guide cover"><b>Parents’ Guide</b><span>How to prepare and organize the 25 days without improvising</span></li>
@@ -810,7 +893,22 @@ body.sb .musicbtn{bottom:calc(86px + env(safe-area-inset-bottom,0px))}
 <li class="wide rv"><div class="wtxt"><b>Assembly Guide</b><span>Measurements, materials and a diagram for every step. Everything you need to build the calendar in about 90 minutes.</span></div><div class="wimgs"><img src="assets/en/adv-guide-1.webp" width="760" height="983" alt="Assembly guide: build the tray, steps and measurements" loading="lazy" decoding="async" data-lb="gb" data-cap="Assembly Guide · build the tray, steps and measurements" data-src="assets/en/adv-guide-1.webp" role="button" tabindex="0" aria-label="Ampliar: Assembly guide: build the tray, steps and measurements"><img src="assets/en/adv-guide-2.webp" width="760" height="983" alt="Assembly guide: door sheet, cut" loading="lazy" decoding="async" data-lb="gb" data-cap="Assembly Guide · door sheet, cut" data-src="assets/en/adv-guide-2.webp" role="button" tabindex="0" aria-label="Ampliar: Assembly guide: door sheet, cut"><img src="assets/en/adv-guide-3.webp" width="760" height="983" alt="Assembly guide: door sheet, fold" loading="lazy" decoding="async" data-lb="gb" data-cap="Assembly Guide · door sheet, fold" data-src="assets/en/adv-guide-3.webp" role="button" tabindex="0" aria-label="Ampliar: Assembly guide: door sheet, fold"><img src="assets/en/adv-guide-4.webp" width="760" height="983" alt="Assembly guide: tray pieces" loading="lazy" decoding="async" data-lb="gb" data-cap="Assembly Guide · tray pieces" data-src="assets/en/adv-guide-4.webp" role="button" tabindex="0" aria-label="Ampliar: Assembly guide: tray pieces"></div></li>
 </ul>
 <p class="soft" style="color:#d6eadf"><b style="color:#fff">You’re not just buying files to print.</b> You’re setting up a 25-day experience for the whole family.</p>
-<p class="cta-row" style="margin-top:1.6rem"><a class="btn btn-red cta-big" href="#checkout" data-buy>I want the complete Mega Pack</a></p>
+<p class="cta-row" style="margin-top:1.6rem"><a class="btn btn-red cta-big" href="#checkout" data-buy>I want the complete Mega Pack · $10</a></p>
+</div></section>
+
+<!-- BONUS -->
+<section class="ice" id="bonos"><div class="wrap center">
+<span class="eyebrow">🎁 Free bonus gifts</span>
+<h2 class="rv">Plus 3 free game packs for family game night</h2>
+<p class="lead">The fun doesn’t stop with the 25 daily adventures. When you get the Mega Pack today, you also receive the Christmas Games Collection at no extra cost.</p>
+<figure class="ph ban rv"><img src="assets/en/bono-games.webp" width="1400" height="1000" alt="Bonus: the Christmas Games Collection with card games, board games and mystery games" loading="lazy" decoding="async"></figure>
+<ul class="checks" style="text-align:left;max-width:560px;margin:1rem auto">
+<li><b>Christmas Card Games</b>: quick games to play at the table.</li>
+<li><b>Christmas Board Games</b>: printable boards to play together.</li>
+<li><b>Christmas Mystery Games</b>: clues and puzzles to solve as a family.</li>
+</ul>
+<p class="soft">Everything is a digital download to print at home. The bonus is included in the price of the Mega Pack.</p>
+<p class="cta-row" style="margin-top:1.4rem"><a class="btn btn-red cta-big" href="#checkout" data-buy>Yes! I want my Mega Pack + free bonus · $10</a></p>
 </div></section>
 
 <!-- 08 THE TIME PROBLEM -->
@@ -824,15 +922,15 @@ body.sb .musicbtn{bottom:calc(86px + env(safe-area-inset-bottom,0px))}
 <li>No need to start from scratch every day.</li>
 </ul>
 <p class="soft">You set up the calendar once, and then you can focus on enjoying the adventures with your kids.</p>
-<p class="cta-row" style="margin-top:1.4rem"><a class="btn btn-red cta-big" href="#checkout" data-buy>Make this Christmas easier</a></p>
+<p class="cta-row" style="margin-top:1.4rem"><a class="btn btn-red cta-big" href="#checkout" data-buy>Make this Christmas easier · $10</a></p>
 </div></section>
 
 <!-- 09 WHO IT'S FOR -->
 <section class="ice"><div class="wrap center">
 <span class="eyebrow">Who WonderDays is for</span>
 <h2 class="rv">Designed for families who want a different kind of Christmas.</h2>
-<p class="lead">WonderDays is perfect for:</p>
-<ul class="checks" style="text-align:left;max-width:600px;margin:1rem auto">
+<div class="who"><figure class="whophoto rv"><img src="assets/photo-generations.webp" width="960" height="1440" alt="Grandparents, parents and kids in Santa hats laughing together around a festive table" loading="lazy" decoding="async" tabindex="0" role="button" data-lb="moments" data-src="assets/photo-generations.webp" data-cap="For the whole family"><figcaption>For the whole family</figcaption></figure><div class="whotxt"><p class="lead">WonderDays is perfect for:</p>
+<ul class="checks" style="text-align:left;margin:1rem 0">
 <li>Parents who want alternatives to screens.</li>
 <li>Families looking for activities to share.</li>
 <li>Moms and dads who need ideas that are already organized.</li>
@@ -840,7 +938,7 @@ body.sb .musicbtn{bottom:calc(86px + env(safe-area-inset-bottom,0px))}
 <li>Parents of kids ages 3 to 10.</li>
 <li>Grandparents and relatives who want to share special moments.</li>
 </ul>
-<p class="big2 rv">You don’t need a perfect house or a free schedule. <em>Just the wish to share small moments.</em></p>
+</div></div><p class="big2 rv">You don’t need a perfect house or a free schedule. <em>Just the wish to share small moments.</em></p>
 </div></section>
 
 <!-- 10 MAIN OFFER -->
@@ -849,11 +947,13 @@ body.sb .musicbtn{bottom:calc(86px + env(safe-area-inset-bottom,0px))}
 <h2 class="rv">Give them 25 days of adventures. Make memories that last far longer.</h2>
 <div class="price"><figure class="megaall"><img src="assets/en/megapack-todo.webp" width="1400" height="1000" alt="The WonderDays Christmas Megapack box surrounded by everything included: calendar, parents’ guide, cards, passport, badges and coloring book" loading="lazy" decoding="async"></figure>
 <div style="color:var(--night);font:400 1.3rem var(--f-display)">WonderDays Christmas Experience · Mega Pack</div>
-<div class="amt">$20</div><div class="per">One-time payment</div>
+<div class="bfbadge">🔥 BLACK FRIDAY · 25% OFF</div><div class="amt"><s class="was" style="font-size:.5em">$20</s> $10</div><div class="per">One-time payment · you save $10</div>
 <p style="margin:.6rem 0 0;font-weight:800">Includes:</p>
 <ul><li>Advent Calendar</li><li>Parents’ Guide</li><li>Assembly Guide</li><li>25 Adventure Cards</li><li>Adventure Passport</li><li>25 Achievement Badges</li><li>Mission Envelopes</li><li>Coloring Book</li><li>Christmas Puzzle</li><li>Letter to Santa</li><li>Family Christmas Playlist</li></ul>
-<p class="cta-row" style="margin-top:1.2rem"><a class="btn btn-red cta-big" id="buy-main" href="#checkout" data-buy>Get the Mega Pack</a></p>
+<p style="margin:.8rem 0 0;font-weight:800">🎁 Plus FREE bonus: Christmas Games Collection (card, board and mystery game packs)</p>
+<p class="cta-row" style="margin-top:1.2rem"><a class="btn btn-red cta-big" id="buy-main" href="#checkout" data-buy>Get the Mega Pack · $10</a></p>
 <p class="small">Digital product · No recurring payments · Download after payment is confirmed.</p>
+<ul class="trustrow dark" aria-label="Buying guarantees"><li data-needs="refund" hidden><i aria-hidden="true">&#128737;&#65039;</i><b>7-day money-back guarantee</b></li><li><i aria-hidden="true">&#9993;&#65039;</i><b>Delivered by email</b></li><li><i aria-hidden="true">&#128179;</i><b>One-time payment</b></li><li class="secure" hidden><i aria-hidden="true">&#128274;</i><b>Secure checkout</b></li></ul>
 </div>
 </div></section>
 
@@ -861,12 +961,12 @@ body.sb .musicbtn{bottom:calc(86px + env(safe-area-inset-bottom,0px))}
 <section class="ice" id="esencial"><div class="wrap center">
 <span class="eyebrow">Second option</span>
 <h2 class="rv">Prefer to start with the essentials?</h2>
-<h3 class="cmph">Compare the two options</h3><div class="cmp rv"><table><thead><tr><th></th><th class="hl2"><small>Best value</small><br>Mega Pack<br>$20</th><th>Essential Pack<br>$13</th></tr></thead><tbody><tr><td>Advent Calendar</td><td class="hl2"><span class="ok">✓</span></td><td><span class="ok">✓</span></td></tr><tr><td>Assembly Guide</td><td class="hl2"><span class="ok">✓</span></td><td><span class="ok">✓</span></td></tr><tr><td>Parents’ Guide</td><td class="hl2"><span class="ok">✓</span></td><td><span class="ok">✓</span></td></tr><tr><td>25 Adventure Cards</td><td class="hl2"><span class="ok">✓</span></td><td><span class="ok">✓</span></td></tr><tr><td>Family Christmas Playlist</td><td class="hl2"><span class="ok">✓</span></td><td><span class="ok">✓</span></td></tr><tr><td>Adventure Passport</td><td class="hl2"><span class="ok">✓</span></td><td><span class="no">—</span></td></tr><tr><td>25 Achievement Badges</td><td class="hl2"><span class="ok">✓</span></td><td><span class="no">—</span></td></tr><tr><td>Mission Envelopes</td><td class="hl2"><span class="ok">✓</span></td><td><span class="no">—</span></td></tr><tr><td>Coloring Book</td><td class="hl2"><span class="ok">✓</span></td><td><span class="no">—</span></td></tr><tr><td>Christmas Puzzle</td><td class="hl2"><span class="ok">✓</span></td><td><span class="no">—</span></td></tr><tr><td>Letter to Santa</td><td class="hl2"><span class="ok">✓</span></td><td><span class="no">—</span></td></tr></tbody><tfoot><tr><td></td><td class="hl2"><a class="btn btn-red btn-sm" href="#checkout" data-buy>Get the Mega Pack</a></td><td><a class="btn btn-red btn-sm" href="#esencial" data-game="essential">Get the Essential</a></td></tr></tfoot></table></div>
+<h3 class="cmph">Compare the two options</h3><div class="cmp rv"><table><thead><tr><th></th><th class="hl2"><small>Best value</small><br>Mega Pack<br>$10</th><th>Essential Pack<br>$7</th></tr></thead><tbody><tr><td>Advent Calendar</td><td class="hl2"><span class="ok">✓</span></td><td><span class="ok">✓</span></td></tr><tr><td>Assembly Guide</td><td class="hl2"><span class="ok">✓</span></td><td><span class="ok">✓</span></td></tr><tr><td>Parents’ Guide</td><td class="hl2"><span class="ok">✓</span></td><td><span class="ok">✓</span></td></tr><tr><td>25 Adventure Cards</td><td class="hl2"><span class="ok">✓</span></td><td><span class="ok">✓</span></td></tr><tr><td>Family Christmas Playlist</td><td class="hl2"><span class="ok">✓</span></td><td><span class="ok">✓</span></td></tr><tr><td>Adventure Passport</td><td class="hl2"><span class="ok">✓</span></td><td><span class="no">—</span></td></tr><tr><td>25 Achievement Badges</td><td class="hl2"><span class="ok">✓</span></td><td><span class="no">—</span></td></tr><tr><td>Mission Envelopes</td><td class="hl2"><span class="ok">✓</span></td><td><span class="no">—</span></td></tr><tr><td>Coloring Book</td><td class="hl2"><span class="ok">✓</span></td><td><span class="no">—</span></td></tr><tr><td>Christmas Puzzle</td><td class="hl2"><span class="ok">✓</span></td><td><span class="no">—</span></td></tr><tr><td>Letter to Santa</td><td class="hl2"><span class="ok">✓</span></td><td><span class="no">—</span></td></tr></tbody><tfoot><tr><td></td><td class="hl2"><a class="btn btn-red btn-sm" href="#checkout" data-buy>Get the Mega Pack · $10</a></td><td><a class="btn btn-red btn-sm" href="#esencial" data-game="essential">Get the Essential</a></td></tr></tfoot></table></div>
 <div class="gm one">
 <div class="it rv"><span class="tagp">Second option</span><img src="assets/en/essential-todo.webp" width="1400" height="1000" alt="The WonderDays Essential Pack box with the advent calendar, assembly guide, parents’ guide and adventure cards" loading="lazy" decoding="async"><div class="tx"><b>WonderDays Essential Pack</b>
 <ul class="checks" style="text-align:left;margin:.2rem auto"><li>Advent Calendar</li><li>Parents’ Guide</li><li>Assembly Guide</li><li>25 Adventure Cards</li><li>Family Christmas Playlist</li></ul>
 <span class="sub">A simple way to bring more adventures into your Christmas.</span>
-<div class="pr"><strong>$13</strong><span class="sub">One-time payment</span></div>
+<div class="pr"><strong>$7</strong><span class="sub">One-time payment</span></div>
 <a class="btn btn-red btn-sm" href="#esencial" data-game="essential">Get the Essential Pack</a><p class="gnote" aria-live="polite"></p>
 <span class="sub">Want the full experience with the passport, badges, envelopes and extra activities? <a href="#checkout" style="color:var(--berry);font-weight:700">Choose the Mega Pack.</a></span></div></div>
 </div>
@@ -876,8 +976,26 @@ body.sb .musicbtn{bottom:calc(86px + env(safe-area-inset-bottom,0px))}
 <section class="gar" id="garantia" hidden><div class="wrap center">
 <span class="eyebrow">Buy with confidence</span>
 <h2 class="rv">We want you to love your experience from the very first moment</h2>
+<div class="garbox rv">
+<div class="seal" aria-hidden="true"><b>7</b><span>DAY</span><small>MONEY-BACK<br>GUARANTEE</small></div>
+<div class="garcopy">
+<h3>If WonderDays isn&rsquo;t right for your family, we&rsquo;ll refund you.</h3>
 <p class="lead" id="garantia-txt"></p>
-<div class="chips3"><span>Digital delivery</span><span>Access to your materials</span><span class="secure" hidden>Secure checkout</span></div>
+<ol class="garsteps">
+<li><b>Try it with your family.</b><span>Download, print and enjoy the first adventures.</span></li>
+<li><b>Not for you? Email us within 7 days.</b><span>Write to the email shown below, within 7 days of your purchase.</span></li>
+<li><b>We refund your payment.</b><span>There&rsquo;s no subscription to cancel: it&rsquo;s a one-time payment.</span></li>
+</ol>
+</div></div>
+<div class="trustgrid">
+<div class="tg rv" data-needs="refund" hidden><i aria-hidden="true">&#128737;&#65039;</i><b>7-day money-back guarantee</b><span>Written in our Terms and Refund Policy at the bottom of this page.</span></div>
+<div class="tg rv d1"><i aria-hidden="true">&#9993;&#65039;</i><b>Delivered by email</b><span>You receive your digital materials by email after your payment is confirmed.</span></div>
+<div class="tg rv d2"><i aria-hidden="true">&#128179;</i><b>One-time payment</b><span>No subscription and no recurring charges. The price you see is the price you pay.</span></div>
+<div class="tg rv"><i aria-hidden="true">&#128424;&#65039;</i><b>Print it at home</b><span>Eleven digital materials you can reprint for your own family&rsquo;s use.</span></div>
+<div class="tg rv d1 secure" hidden><i aria-hidden="true">&#128274;</i><b>Secure checkout</b><span>Payments are handled by our checkout provider. We never see or store your full card number.</span></div>
+<div class="tg rv d2" data-needs="contact" hidden><i aria-hidden="true">&#128587;</i><b>Real people by email</b><span>Questions or need help? Write to <a class="cemail" href="#"></a></span></div>
+</div>
+<p class="gnote2 rv">Clear policies: our Privacy Policy, Terms &amp; Conditions and Refund Policy are available at the bottom of this page.</p>
 </div></section>
 
 <!-- 12 FAQ -->
@@ -893,18 +1011,20 @@ body.sb .musicbtn{bottom:calc(86px + env(safe-area-inset-bottom,0px))}
 <details><summary>Can I print the materials again?</summary><p>Yes, you can reprint them for your own family’s use.</p></details>
 <details><summary>How do I receive my purchase?</summary><p>You receive the digital materials by email after your payment is confirmed.</p></details>
 <details><summary>Do I have to pay every month?</summary><p>No. It’s a one-time payment, with no subscription.</p></details>
+<details><summary>Are the bonus games included in the price?</summary><p>Yes. The Christmas Games Collection (card, board and mystery game packs) is included with the Mega Pack at no additional cost.</p></details>
+<details><summary>Is the Black Friday price a limited-time offer?</summary><p>Yes. The Black Friday price may end without notice, so we recommend getting it while it’s available.</p></details>
 </div></section>
 
 <!-- 13 FINAL CLOSE -->
 <section class="close snowy"><div class="wrap">
-<span class="eyebrow">A Christmas to remember</span>
+<figure class="closephoto rv"><img src="assets/photo-pajamas.webp" width="960" height="1440" alt="A family in matching red Christmas sweaters and plaid pajamas, sitting together with their golden retriever among the presents" loading="lazy" decoding="async" tabindex="0" role="button" data-lb="moments" data-src="assets/photo-pajamas.webp" data-cap="Christmas will pass. The memories will stay."></figure><span class="eyebrow">A Christmas to remember</span>
 <p class="big">Christmas will pass. <em>The memories will stay.</em></p>
 <p class="lead">Your kids won’t remember every gift or every decoration. But they might remember the nights playing together, the little adventures, the things they made and the laughter around the table.</p>
 <p class="lead" style="margin-top:1rem">This Christmas, give yourself more chances to spend time with them.</p>
 <p class="lead" style="margin-top:1rem"><b>25 days. 25 adventures. So many moments to remember.</b></p>
 <p style="margin-top:1.4rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-size:.9rem;color:var(--gold)">WonderDays Christmas Experience · Mega Pack</p>
-<div class="closeprice">$20 · One-time payment</div>
-<p class="cta-row"><a class="btn btn-red cta-big" href="#checkout" data-buy>I want an unforgettable Christmas</a></p>
+<div class="closeprice"><s class="was">$20</s> $10 · Black Friday · One-time payment</div>
+<p class="cta-row"><a class="btn btn-red cta-big" href="#checkout" data-buy>I want an unforgettable Christmas · $10</a></p>
 <p class="fine" style="margin-top:.8rem">Digital product · Download after payment is confirmed · No subscription.</p>
 </div></section>
 </main>
@@ -914,14 +1034,14 @@ body.sb .musicbtn{bottom:calc(86px + env(safe-area-inset-bottom,0px))}
 
 
 <button id="music" class="musicbtn ask" type="button" aria-pressed="false" aria-label="Turn on the Christmas music"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><g class="waves"><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></g></svg><span>Music</span></button>
-<div class="sticky" id="sticky"><span>Mega Pack · $20<small>Less than $1 a day</small></span><a class="btn btn-red" href="#checkout" data-buy>Get it</a></div>
+<div class="sticky" id="sticky"><span>Mega Pack · $10<small>Less than $1 a day</small></span><a class="btn btn-red" href="#checkout" data-buy>Get it · $10</a></div>
 
 <div id="order" class="modal" role="dialog" aria-modal="true" aria-labelledby="ot" hidden><div class="sheet">
 <button class="mx" type="button" aria-label="Close">×</button>
 <span class="eyebrow">Your order</span>
 <h3 id="ot">The Christmas Experience · Mega Pack</h3>
 <ul><li>25-door Advent Calendar</li><li>Parents’ Guide and Assembly Guide</li><li>25 Adventure Cards</li><li>Adventure Passport and 25 badges</li><li>Mission Envelopes</li><li>Coloring Book, Puzzle, Letter to Santa and playlist</li></ul>
-<div class="tot"><span>One payment · no subscription</span><b>$20</b></div>
+<div class="tot"><span>One payment · no subscription</span><b>$10</b></div>
 <small>Less than $1 per adventure day. Digital delivery after payment is confirmed. Nothing physical is shipped.</small>
 <a class="btn btn-red" id="go" href="#">Continue to payment</a>
 <div id="go-note" role="status" hidden></div>
@@ -931,24 +1051,18 @@ body.sb .musicbtn{bottom:calc(86px + env(safe-area-inset-bottom,0px))}
 
 <div id="lb" role="dialog" aria-modal="true" aria-label="Image viewer"><span class="count"></span><button class="x" aria-label="Close">×</button><button class="p" aria-label="Previous">‹</button><img alt=""><button class="n" aria-label="Next">›</button><div class="cap"></div></div>
 
-<button class="chat-fab" id="chat-fab" type="button" aria-label="Open the chat with Santa Claus" aria-expanded="false"><span class="av"><img src="assets/chat-santa.webp" width="256" height="256" alt=""><i aria-hidden="true"></i></span><span class="tx"><b>Chat with Santa</b><small>Ask him anything</small></span></button>
-<div class="chat-tip" id="chat-tip" hidden><button type="button" aria-label="Close tip">×</button><div class="tav"><img src="assets/chat-santa.webp" width="256" height="256" alt=""><strong>Santa Claus</strong></div><b>Ho, ho, ho! Welcome to WonderDays!</b> I’m Santa: I’ll tell you what’s in the Mega Pack and help you buy.<div class="tq"><button type="button" data-q="incluye">What’s included?</button><button type="button" data-q="precio">How much is it?</button><button type="button" data-q="pago" class="hot">I want to buy</button></div></div>
-<section class="chat" id="chat" role="dialog" aria-label="Chat with Santa Claus" hidden>
-<div class="chat-h"><img class="chat-av" src="assets/chat-santa.webp" width="256" height="256" alt=""><div><b>Santa Claus</b><small>Automatic assistant · instant answers</small></div><button class="cx" type="button" aria-label="Close the chat">×</button></div>
-<div class="chat-b" id="chat-b" aria-live="polite"></div>
-<div class="chips-q" id="chat-q"></div>
-<form class="chat-f" id="chat-form" autocomplete="off"><input id="chat-in" type="text" placeholder="Type your question…" aria-label="Type your question" maxlength="200"><button type="submit" aria-label="Send"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg></button></form>
-<div class="chat-note">Santa is an automatic assistant, not a person.</div>
-</section>
+
 <script>
 (function(){
 /* ===== Pegar aca el enlace de pago cuando exista ===== */
-var LINKS={mega:"https://wonderdays-megapack.impultienda.ar",essential:"https://megapack-essencial.impultienda.ar"};
+var LINKS={mega:"https://wonderdays-megapack.impultienda.ar/checkout/wonderday-essential",essential:"https://megapack-essencial.impultienda.ar/checkout/wonderdays-christmas-mega-pack"};
 var CHECKOUT_URL=LINKS.mega;
 /* ===== Datos que completa el dueño. Aparecen en la página solo si están escritos ===== */
-var CONTACT="";      /* correo o enlace de contacto, por ejemplo: hola@tudominio.com */
-var REFUND="";       /* texto de devolución, por ejemplo: Tenés 14 días para pedir el reembolso escribiéndonos. */
-var SELLER="";       /* nombre del negocio, por ejemplo: WonderDays by Nombre S.A. */
+var CONTACT="nahuelsummerdreams@gmail.com";      /* correo o enlace de contacto, por ejemplo: hola@tudominio.com */
+var REFUND_TXT="7-day money-back guarantee. If WonderDays isn’t right for your family, email us at {EMAIL} within 7 days of your purchase and we’ll refund your payment. Your purchase is a one-time payment for a digital product, delivered by email after your payment is confirmed.";
+var REFUND=CONTACT?REFUND_TXT.split("{EMAIL}").join(CONTACT):"";
+window.WD_SHARED={LINKS:LINKS,CONTACT:CONTACT,REFUND:REFUND};
+var SELLER="WonderDays";       /* nombre del negocio, por ejemplo: WonderDays by Nombre S.A. */
 var PRICE_UNTIL="";  /* fecha de fin del precio de lanzamiento, por ejemplo: 7 de diciembre */
 var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
 var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
@@ -1059,94 +1173,26 @@ $$('.flip').forEach(function(f){f.addEventListener('click',function(){f.classLis
 var dcn=document.getElementById('dcount'),dfl=document.getElementById('dfill');
 if(doors&&dcn){doors.addEventListener('click',function(){setTimeout(function(){var n=Array.prototype.filter.call(doors.querySelectorAll('.door'),function(x){return x.classList.contains('seen')||x.getAttribute('aria-pressed')==='true'}).length;dcn.textContent=n;dfl.style.width=(n/25*100)+'%'},60)})}
 
-/* ===== Purchase assistant (automatic answers built from the page data) ===== */
-var chat=$('#chat'),fab=$('#chat-fab'),tip=$('#chat-tip'),cb=$('#chat-b'),cq=$('#chat-q'),cform=$('#chat-form'),cin=$('#chat-in');
-var greeted=false,tipShown=false,lastTopic='';
-function norm(t){return (t||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9ñ ]/g,' ')}
-var KB={
- incluye:'The Mega Pack comes with <b>11 digital materials</b> to print: the 25-door Advent calendar, 25 double-sided adventure cards, the assembly guide, the parents’ guide, the passport, 25 badges, a coloring book, a Christmas puzzle, mission envelopes, a letter to Santa with its envelope and a Christmas playlist.',
- precio:'It’s a <b>one-time payment of $20</b>, with no subscription. That’s less than $1 for each of the 25 days.',
- edad:'It’s designed for kids <b>ages 3 to 10</b>, with activities the whole family can do together. With younger kids, a grown-up reads the card and helps with the scissors; older kids can do most of it on their own.',
- recibir:'It’s <b>100% digital</b>: after you buy, you get instant access to the files so you can download and print them at home. Nothing physical is shipped.',
- necesito:'You’ll need <b>a printer, paper, cardstock, scissors and glue</b>. You add the little treats for the calendar doors (candy, stickers, notes) yourself.',
- tiempo:'Setting up the calendar takes about <b>90 minutes, just once</b>, and the guide includes a diagram for every step. After that, you open one door a day and do the day’s mission; each card says how long it takes.',
- fisico:'No, it’s not a physical product. They’re digital files that you print at home.',
- suscripcion:'There’s no subscription. It’s a <b>single payment of $20</b>.',
- reuso:'Yes, they’re files, so you can print them again next year. They’re for your own family’s use, not for resale.',
- empezar:'The intended start date is <b>December 1</b>, so you reach Christmas with all 25 doors opened. But you can adjust the schedule to fit your family’s routine.',
- devol:'Right now this page doesn’t publish a refund policy, so I’d rather not promise anything that isn’t in writing.',
- pago:'',
- contacto:'I’m Santa, but I’m an automatic assistant, and this page doesn’t publish a direct contact. I can help with what’s included, the price, the timing and how to buy.',
- gracias:'Ho, ho, ho! You’re welcome! If you like, I’ll get your order ready.',
- saludo:'Ho, ho, ho! Welcome to WonderDays! I’m Santa, and I’m here to tell you what’s in the Mega Pack, what it costs and to help you buy. Where should we start?'
-};
-var RULES=[
- ['precio',/(how much|price|cost|pricey|cheap|expensive|dollar|usd|worth)/],
- ['incluye',/(include|included|inside|come with|comes with|contain|what do i get|what s in|what is in|what is it|pieces|materials|content|calendar|card|passport|badge|envelope|color|puzzle|guide|playlist)/],
- ['edad',/(\bage\b|ages|how old|years|kid|child|children|toddler|baby|little|older|teen|3 to 10)/],
- ['recibir',/(receive|download|delivery|deliver|email|e mail|digital|access|arrive|get it|how do i get)/],
- ['necesito',/(need|printer|print|paper|cardstock|scissors|glue|supplies)/],
- ['tiempo',/(time|long|minutes|hours|assembly|assemble|build|hard|easy|difficult|complicated)/],
- ['fisico',/(physical|ship|shipping|mailed|address|real box)/],
- ['suscripcion',/(subscri|monthly|recurring|renew|charged every)/],
- ['reuso',/(reuse|reprint|print again|next year|resell|share|more than one|siblings)/],
- ['empezar',/(start|begin|december|date|when|1st)/],
- ['devol',/(refund|money back|guarantee|return|complain)/],
- ['contacto',/(contact|whatsapp|phone|person|human|talk to|speak to|support|customer service)/],
- ['pago',/(buy|purchase|pay|payment|checkout|credit card|paypal|want it|i want)/],
- ['gracias',/(thank|thanks|great|perfect|awesome|\bok\b|okay|cool)/],
- ['saludo',/(\bhello\b|\bhi\b|\bhey\b|good morning|good afternoon|good evening)/]
-];
-function addMsg(html,who,extra){var d=document.createElement('div');d.className='msg '+who;d.innerHTML=html;if(extra){d.appendChild(extra)}cb.appendChild(d);cb.scrollTop=cb.scrollHeight;return d}
-function buyBtn(label){var b=document.createElement('button');b.type='button';b.className='go';b.textContent=label||'See my order · $20';b.addEventListener('click',function(){closeChat();openOrder(fab)});return b}
-function setQ(list){cq.innerHTML='';list.forEach(function(q){var b=document.createElement('button');b.type='button';b.textContent=q[0];if(q[2])b.className='hot';b.addEventListener('click',function(){ask(q[0],q[1])});cq.appendChild(b)})}
-var MENU=[['What’s included?','incluye'],['How much is it?','precio'],['What ages is it for?','edad'],['How do I get it?','recibir'],['What do I need to set it up?','necesito'],['I want to buy','pago',1]];
-function reply(topic){
- var wait=reduce?0:650,t=document.createElement('div');t.className='msg bot typing';t.innerHTML='<i></i><i></i><i></i>';cb.appendChild(t);cb.scrollTop=cb.scrollHeight;
- setTimeout(function(){
-  t.remove();lastTopic=topic;
-  if(topic==='pago'){
-   if(CHECKOUT_URL){addMsg('Ho, ho, ho, wonderful! It’s <b>$20</b>, one-time payment with instant digital access. I’ll open your order summary so you can continue to payment.','bot',buyBtn('See my order · $20'))}
-   else{addMsg('Ho, ho, ho, wonderful! It’s <b>$20</b>, one-time payment. I’ll open the order summary. To be clear: <b>checkout isn’t enabled on this page yet</b>, so you won’t be able to complete the purchase just now.','bot',buyBtn('See my order · $20'))}
-   setQ([['What’s included?','incluye'],['How long does setup take?','tiempo']]);return}
-  if(topic==='edad2'){addMsg('Perfect: the Mega Pack works for every age from 3 to 10. The cards can be adapted to each child, and if you have several kids, you can all do the mission together.','bot');setQ([['What’s included?','incluye'],['I want to buy','pago',1]]);return}
-  if(topic==='ayuda'){addMsg('Happy to help you choose. <b>How old are your kids?</b>','bot');setQ([['3 to 5','edad2'],['6 to 8','edad2'],['9 to 10','edad2'],['I have several','edad2']]);return}
-  var h=KB[topic]||KB.contacto;
-  if(topic==='fallback'){h='Ho, ho... I’m not sure I understood. I can answer questions about <b>what’s included, the price, the ages, how you get it, what you need and how long it takes</b>. Pick an option:'}
-  var extra=null;if(topic==='precio'||topic==='incluye'||topic==='gracias'||topic==='suscripcion'){extra=buyBtn('See my order · $20')}
-  addMsg(h,'bot',extra);
-  setQ(topic==='saludo'?MENU:[['Help me choose','ayuda'],['What’s included?','incluye'],['How much is it?','precio'],['I want to buy','pago',1]].filter(function(q){return q[1]!==topic}));
- },wait);
-}
-function ask(text,topic){addMsg(text.replace(/</g,'&lt;'),'me');if(!topic){var n=norm(text);topic='fallback';for(var k=0;k<RULES.length;k++){if(RULES[k][1].test(n)){topic=RULES[k][0];break}}}reply(topic)}
-function openChat(){tip.hidden=true;chat.hidden=false;fab.hidden=true;fab.setAttribute('aria-expanded','true');if(!greeted){greeted=true;addMsg('<span class="logobox"><img src="assets/logo-cream.webp" width="600" height="248" alt="WonderDays"></span>'+KB.saludo,'bot');setQ(MENU)}setTimeout(function(){cin.focus()},50)}
-function closeChat(){chat.hidden=true;fab.hidden=false;fab.setAttribute('aria-expanded','false')}
-fab.addEventListener('click',openChat);
-$('.cx',chat).addEventListener('click',closeChat);
-$('button',tip).addEventListener('click',function(){tip.hidden=true});
-tip.addEventListener('click',function(e){if(e.target.tagName!=='BUTTON')openChat()});
-cform.addEventListener('submit',function(e){e.preventDefault();var v=cin.value.trim();if(!v)return;cin.value='';ask(v)});
-chat.addEventListener('keydown',function(e){if(e.key==='Escape')closeChat()});
-$$('[data-chat]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();openChat()})});
-/* welcome tip, once per visit: after 7 seconds or when the hero is passed */
-function showTip(){if(tipShown||!chat.hidden||!order.hidden||document.body.classList.contains('fabhide'))return;var seen=false;try{seen=sessionStorage.getItem('wd_tip')==='1'}catch(e){}if(seen){tipShown=true;return}tipShown=true;tip.hidden=false;try{sessionStorage.setItem('wd_tip','1')}catch(e){}setTimeout(function(){tip.hidden=true},14000)}
-setTimeout(showTip,7000);
-
 /* ===== Owner data (only shown when filled in above) ===== */
 (function(){
  var faq=$('#faq .wrap'),lg=$('#legal');
  function addQ(q,a){var d=document.createElement('details'),s=document.createElement('summary'),p=document.createElement('p');s.textContent=q;p.textContent=a;d.appendChild(s);d.appendChild(p);faq.appendChild(d)}
- if(REFUND){addQ('What if it’s not for me?',REFUND);KB.devol=REFUND}
- if(CONTACT){addQ('How do I reach you?','Email us at '+CONTACT+'.');KB.contacto='You can email us at '+CONTACT+'.'}
+ if(REFUND){addQ('What if it’s not for me?',REFUND)}
+ if(REFUND){['#checkout .small','#esencial .gnote','.close .fine'].forEach(function(q){var el=$(q);if(!el)return;var b=document.createElement('div');b.className='gbadge';b.innerHTML='🛡️ <b>7-day money-back guarantee</b>';el.parentNode.insertBefore(b,el.nextSibling)})}
+ if(CONTACT){addQ('How do I reach you?','Email us at '+CONTACT+'.')}
  var bits=[];if(SELLER)bits.push('© '+SELLER);if(CONTACT)bits.push('Contact: '+CONTACT);lg.textContent=bits.join(' · ');
  if(PRICE_UNTIL){$$('.priceuntil').forEach(function(e){e.textContent='Launch price until '+PRICE_UNTIL;e.hidden=false})}
 })();
 
 /* ===== versión 13 secciones: bloques que dependen de datos del dueño ===== */
-var PRIVACY="",TERMS="",PLAYLIST_URL="";   /* PRIVACY y TERMS: texto completo; PLAYLIST_URL: enlace de la playlist */
+var PRIVACY=CONTACT?"Privacy Policy · Last updated November 26, 2026\n\nWonderDays sells digital Christmas printables to parents and other adults. This site is for adults, not for children, and we do not knowingly collect information from children.\n\nWhat we collect: when you buy, our checkout provider collects your name, email and payment details to process the order and deliver your files. We receive your name and email so we can deliver the product and answer your messages. We never see or store your full card number.\n\nAnalytics and advertising: this site uses the Meta Pixel to measure visits and clicks to the checkout so we can understand how our ads perform. The Pixel may collect information such as the pages you view and your device and browser data, and shares it with Meta under Meta’s own privacy policy.\n\nHow we use it: to deliver your purchase, provide support, prevent fraud and measure our advertising. We do not sell your personal information.\n\nYour choices: you can ask us to access or delete the information we hold about you by emailing {EMAIL}. You can also manage ad preferences in your Meta account settings.\n\nContact: {EMAIL}".split("{EMAIL}").join(CONTACT):"",TERMS=CONTACT?"Terms & Conditions · Last updated November 26, 2026\n\n1. The product. WonderDays products are digital files (PDF and other printable materials). Nothing physical is shipped. You need a printer, paper and basic craft supplies.\n\n2. Personal use. Your purchase gives you a personal, non-transferable license to print and use the materials with your own family. You may reprint them for your own household. You may not resell, share, upload or redistribute the files or use them commercially.\n\n3. Delivery. Access is delivered digitally after your payment is confirmed. If you don’t receive it, check your spam folder and email us at {EMAIL}.\n\n4. Refunds. We offer a 7-day money-back guarantee. To request a refund, email {EMAIL} within 7 days of your purchase and we will refund your payment.\n\n5. Payments. Payments are processed by our checkout provider. Prices are shown in US dollars and are one-time payments, with no subscription.\n\n6. Safety. Activities are designed to be done together with an adult. Adults are responsible for supervising children, especially when using scissors, glue or the kitchen. Allergies, food safety and age suitability are the adult’s responsibility.\n\n7. No guarantees of results. WonderDays is meant to help families spend time together. We do not promise any specific result.\n\n8. Changes. We may update these terms. The version published on this page applies.\n\nContact: {EMAIL}".split("{EMAIL}").join(CONTACT):"",PLAYLIST_URL="";   /* PRIVACY y TERMS: texto completo; PLAYLIST_URL: enlace de la playlist */
 (function(){
  if(CHECKOUT_URL){$$('.secure').forEach(function(e){e.hidden=false})}
  if(REFUND){var g=$('#garantia');if(g){g.hidden=false;var t=$('#garantia-txt');if(t)t.textContent=REFUND}}
+ $$('[data-needs="refund"]').forEach(function(e){e.hidden=!REFUND});
+ $$('[data-needs="contact"]').forEach(function(e){e.hidden=!CONTACT});
+ $$('.cemail').forEach(function(e){if(CONTACT){e.textContent=CONTACT;e.href='mailto:'+CONTACT}});
+ var stl=$('#sticky small');if(REFUND&&stl)stl.textContent='Less than $1 a day \u00b7 7-day guarantee';
  if(PLAYLIST_URL){var a=$('#pl-link');if(a){a.href=PLAYLIST_URL;a.target='_blank';a.rel='noopener noreferrer';a.hidden=false}}
  var lm=$('#legalm'),lt=$('#lt'),lbd=$('#lbody'),box=$('#legal-links');
  function link(label,text){if(!text)return;var b=document.createElement('button');b.type='button';b.textContent=label;b.addEventListener('click',function(){lt.textContent=label;lbd.textContent=text;lm.hidden=false;document.body.style.overflow='hidden'});box.appendChild(b)}
@@ -1161,16 +1207,7 @@ var PRIVACY="",TERMS="",PLAYLIST_URL="";   /* PRIVACY y TERMS: texto completo; P
  var intro=$('#intro'),welcomed=false;
  function seenGet(k){try{return sessionStorage.getItem(k)==='1'}catch(e){return false}}
  function seenSet(k){try{sessionStorage.setItem(k,'1')}catch(e){}}
- function welcome(){
-  if(welcomed)return;welcomed=true;tipShown=true;
-  if(seenGet('wd_welcome'))return;
-  setTimeout(function(){
-   if(!order.hidden||lb.classList.contains('open')||!chat.hidden)return;
-   seenSet('wd_welcome');
-   if(window.innerWidth>=900){openChat()}
-   else{tip.hidden=false;setTimeout(function(){tip.hidden=true},20000)}
-  },1300);
- }
+ function welcome(){welcomed=true}
  function endIntro(){
   seenSet('wd_intro');
   if(intro){intro.classList.add('off');setTimeout(function(){if(intro&&intro.parentNode){intro.parentNode.removeChild(intro)}},600)}
@@ -1180,8 +1217,6 @@ var PRIVACY="",TERMS="",PLAYLIST_URL="";   /* PRIVACY y TERMS: texto completo; P
   intro.addEventListener('click',endIntro);
   var fl=$('#intro .fly');if(fl){fl.addEventListener('animationend',function(ev){if(ev.animationName==='fly')setTimeout(endIntro,1500)})}setTimeout(endIntro,7500);
  }else{if(intro&&intro.parentNode)intro.parentNode.removeChild(intro);welcome()}
- /* botones de respuesta rápida dentro del aviso de bienvenida */
- $$('.chat-tip .tq button').forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var txt=b.textContent,topic=b.dataset.q;openChat();ask(txt,topic)})});
  /* título que aparece palabra por palabra */
  if(!reduce){var h=$('.hero h1');if(h&&!h.dataset.sp){h.dataset.sp='1';var words=h.textContent.trim().split(/\s+/);h.textContent='';words.forEach(function(w,i){var sp=document.createElement('span');sp.className='w';sp.style.animationDelay=((document.documentElement.classList.contains('seen')?0.1:4.0)+i*0.07)+'s';sp.textContent=w;h.appendChild(sp);if(i<words.length-1)h.appendChild(document.createTextNode(' '))})}}
 })();
@@ -1272,4 +1307,7 @@ var PRIVACY="",TERMS="",PLAYLIST_URL="";   /* PRIVACY y TERMS: texto completo; P
 })();
 })();
 </script>
+<script src="assistant/knowledge.js"></script>
+<script src="assistant/engine.js"></script>
+<script src="assistant/ui.js"></script>
 </body></html>
